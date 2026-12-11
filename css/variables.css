@@ -1,0 +1,35 @@
+:root {
+  /* Paleta Corporativa Andean Superfoods (Agroindustria Premium & Sostenibilidad) */
+  --emerald-950: #06281e;
+  --emerald-900: #0b3b2c;
+  --emerald-800: #11543f;
+  --emerald-600: #198754;
+  --emerald-100: #e6f4ee;
+
+  --gold-600: #b47b16;
+  --gold-500: #d99b26;
+  --gold-100: #fef6e6;
+
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --slate-600: #475569;
+  --slate-400: #94a3b8;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --slate-50:  #f8fafc;
+  --white:     #ffffff;
+
+  /* Estados Semáforo BSC */
+  --status-green: #16a34a;
+  --status-amber: #d97706;
+  --status-red:   #dc2626;
+
+  /* Tipografía y Espaciado */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body:    'Inter', sans-serif;
+  --sidebar-w:    270px;
+  --radius-md:    12px;
+  --radius-lg:    16px;
+  --shadow-sm:    0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md:    0 10px 25px rgba(15, 23, 42, 0.08);
+}
